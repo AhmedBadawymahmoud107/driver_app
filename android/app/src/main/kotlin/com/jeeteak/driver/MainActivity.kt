@@ -1,4 +1,4 @@
-package com.example.driver_app
+package com.jeeteak.driver
 
 import io.flutter.embedding.android.FlutterActivity
 
